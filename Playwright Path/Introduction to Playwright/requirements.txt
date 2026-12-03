@@ -1,0 +1,7 @@
+playwright
+pytest
+pytest-playwright
+python-dotenv
+pytest-html
+pytest-xdist
+pytest-rerunfailures
